@@ -39,6 +39,7 @@ constexpr Language kLanguages[] = {
     {"pt-BR", "Portugu\xC3\xAAs (Brasil)"},                                   // Português (Brasil)
     {"ru-RU", "\xD0\xA0\xD1\x83\xD1\x81\xD1\x81\xD0\xBA\xD0\xB8\xD0\xB9"},  // Русский
     {"tr-TR", "T\xC3\xBCrk\xC3\xA7" "e"},                                   // Türkçe
+    {"it-IT", "Italiano"},
 };
 std::string g_language = "en-US";
 std::map<std::string, std::string> g_active;  // the selected language's entries; empty for English

@@ -1,0 +1,37 @@
+name: Build Kerosene
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build Kerosene
+        shell: cmd
+        run: call build.bat < nul
+
+      - name: Package plugin and data
+        shell: pwsh
+        run: |
+          $package = Join-Path $env:RUNNER_TEMP "kerosene-package"
+          $data = Join-Path $package "Kerosene"
+          New-Item -ItemType Directory -Force -Path $data | Out-Null
+          Copy-Item "build\Kerosene.asi" $package
+          Copy-Item "data\*" $data -Recurse
+          Compress-Archive -Path "$package\*" -DestinationPath "build\Kerosene-online.zip" -Force
+
+      - name: Upload installable package
+        uses: actions/upload-artifact@v4
+        with:
+          name: Kerosene-${{ github.sha }}
+          path: build/Kerosene-online.zip
+          if-no-files-found: error
+          retention-days: 14
