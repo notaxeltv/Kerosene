@@ -191,6 +191,10 @@ writes `build\Kerosene.asi`. `release.bat` also makes the two zips and their SHA
 its version info (Properties > Details), made from `src/version.h`. Details, the code layout and the research notes:
 [docs/DEVELOPING.md](docs/DEVELOPING.md).
 
+To build without installing Visual Studio, push a commit to GitHub and open the repository's **Actions > Build
+Kerosene** run. Download the `Kerosene-<commit>` artifact and extract `Kerosene-online.zip`; copy `Kerosene.asi` and
+the `Kerosene` folder into your emulator's mods folder next to `ViceHook.dll`. Artifacts are kept for 14 days.
+
 ## Credits
 
 - [ViceHook](https://github.com/0x000NULL/vicehook) (MIT): the script hook Kerosene runs on (the zip's build is the
