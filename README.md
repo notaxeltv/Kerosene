@@ -136,7 +136,7 @@ folder. Linux: a user runs it on larp under Wine/Proton (install into larp's fol
 - **Training Levels (game 1.0.2.1):** each character's strength, cardio and focus level, points and workouts, locks
   that hold between sessions, Max Out Training, and max health and stamina (+10 per level, as the game's workouts
   give). Save and reload after a strength change to see the new body.
-- **Menu:** Remember Options, Key Bindings, hotkeys on keyboard or pad, 8 languages, custom themes, addons, Reset
+- **Menu:** Remember Options, Key Bindings, hotkeys on keyboard or pad, 9 languages, custom themes, addons, Reset
   Kerosene (settings and characters back to how they were)
 
 Every feature, with its status, is in [docs/FEATURES.md](docs/FEATURES.md).
@@ -148,7 +148,7 @@ Experimental Options locks them); **N/A** = no native for it in 1.0.2.1 yet (the
 ## Languages
 
 English (default), 简体中文 (by [xuanwoa](https://github.com/xuanwoa)), Français, Deutsch, Español (Latinoamérica),
-Português (Brasil), Русский and Türkçe: **Settings > Language**, then reload the plugins (saved as `language=fr-FR` and
+Português (Brasil), Русский, Türkçe and Italiano: **Settings > Language**, then reload the plugins (saved as `language=fr-FR` and
 so on in `Kerosene\settings.ini`). Clothing, vehicle and weapon names are the game's own in each of its languages;
 anything not translated yet shows in English. To translate: [docs/TRANSLATING.md](docs/TRANSLATING.md).
 
